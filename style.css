@@ -207,7 +207,7 @@ a:focus-visible { outline: 3px solid var(--vert); outline-offset: 3px; }
 
 .barre span {
   display: block;
-  width: 65%;
+  width: 70%;
   height: 100%;
   background: var(--gris);
 }
@@ -222,7 +222,7 @@ a:focus-visible { outline: 3px solid var(--vert); outline-offset: 3px; }
 
 .barre1 span {
   display: block;
-  width: 40%;
+  width: 50%;
   height: 100%;
   background: var(--gris);
 }
