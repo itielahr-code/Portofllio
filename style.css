@@ -222,11 +222,25 @@ a:focus-visible { outline: 3px solid var(--vert); outline-offset: 3px; }
 
 .barre1 span {
   display: block;
+  width: 40%;
+  height: 100%;
+  background: var(--gris);
+}
+.barre2 {
+  width: 100%;
+  max-width: 360px;
+  height: 8px;
+  background: var(--gris-clair);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.barre2 span {
+  display: block;
   width: 10%;
   height: 100%;
   background: var(--gris);
 }
-
 .niveau { margin: .4rem 0 0; font-size: .95rem; color: var(--gris-fonce); }
 
 .pied {
