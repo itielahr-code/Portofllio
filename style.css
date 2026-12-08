@@ -251,7 +251,7 @@ a:focus-visible { outline: 3px solid var(--vert); outline-offset: 3px; }
   color: var(--gris-fonce);
 }
 
-.pied p { margin: 0; }
+.pied p { margin: 0; position: fixed; bottom: 0px}
 
 /* =====================================================
    RESPONSIVE
